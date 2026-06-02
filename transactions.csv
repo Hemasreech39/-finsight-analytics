@@ -1,0 +1,649 @@
+Date,Merchant,Amount,Category,Month,MonthName,MonthNum
+2024-01-01,ExxonMobil,53.79,Transport,2024-01,Jan,1
+2024-01-01,Local Restaurant,12.95,Food & Dining,2024-01,Jan,1
+2024-01-01,McDonalds,13.75,Food & Dining,2024-01,Jan,1
+2024-01-02,Dominos,35.92,Food & Dining,2024-01,Jan,1
+2024-01-02,Udemy,33.79,Education,2024-01,Jan,1
+2024-01-03,Netflix,16.78,Entertainment,2024-01,Jan,1
+2024-01-03,DoorDash,30.4,Food & Dining,2024-01,Jan,1
+2024-01-04,Verizon,50.22,Utilities,2024-01,Jan,1
+2024-01-04,Nike,177.56,Shopping,2024-01,Jan,1
+2024-01-05,Chevron,34.68,Transport,2024-01,Jan,1
+2024-01-07,Walmart,84.17,Shopping,2024-01,Jan,1
+2024-01-08,Chipotle,34.46,Food & Dining,2024-01,Jan,1
+2024-01-08,Publix,80.09,Groceries,2024-01,Jan,1
+2024-01-09,Kroger,47.43,Groceries,2024-01,Jan,1
+2024-01-10,Spotify,8.7,Entertainment,2024-01,Jan,1
+2024-01-11,Shell Gas,24.68,Transport,2024-01,Jan,1
+2024-01-12,Panera Bread,29.15,Food & Dining,2024-01,Jan,1
+2024-01-12,Dropbox,15.28,Subscriptions,2024-01,Jan,1
+2024-01-13,McDonalds,27.08,Food & Dining,2024-01,Jan,1
+2024-01-14,Chevron,29.97,Transport,2024-01,Jan,1
+2024-01-14,Panera Bread,16.11,Food & Dining,2024-01,Jan,1
+2024-01-14,Microsoft 365,7.36,Subscriptions,2024-01,Jan,1
+2024-01-15,Panera Bread,11.51,Food & Dining,2024-01,Jan,1
+2024-01-16,Doctor Visit,21.56,Health,2024-01,Jan,1
+2024-01-17,Walmart,108.92,Shopping,2024-01,Jan,1
+2024-01-17,Udemy,21.14,Education,2024-01,Jan,1
+2024-01-18,Chick-fil-A,13.82,Food & Dining,2024-01,Jan,1
+2024-01-18,Microsoft 365,23.08,Subscriptions,2024-01,Jan,1
+2024-01-19,Dropbox,11.07,Subscriptions,2024-01,Jan,1
+2024-01-19,Apartment Rent,2732.55,Rent,2024-01,Jan,1
+2024-01-20,Panera Bread,28.09,Food & Dining,2024-01,Jan,1
+2024-01-20,Lyft,36.46,Transport,2024-01,Jan,1
+2024-01-20,Gym Membership,77.51,Health,2024-01,Jan,1
+2024-01-21,Zara,170.71,Shopping,2024-01,Jan,1
+2024-01-21,McDonalds,6.0,Food & Dining,2024-01,Jan,1
+2024-01-21,Aldi,109.0,Groceries,2024-01,Jan,1
+2024-01-22,Subway,33.07,Food & Dining,2024-01,Jan,1
+2024-01-22,Lyft,39.82,Transport,2024-01,Jan,1
+2024-01-22,Electric Bill,69.43,Utilities,2024-01,Jan,1
+2024-01-24,Chevron,36.95,Transport,2024-01,Jan,1
+2024-01-24,Olive Garden,26.45,Food & Dining,2024-01,Jan,1
+2024-01-25,Amazon,125.8,Shopping,2024-01,Jan,1
+2024-01-25,Panera Bread,9.09,Food & Dining,2024-01,Jan,1
+2024-01-25,Steam,17.19,Entertainment,2024-01,Jan,1
+2024-01-25,Walmart Grocery,130.97,Groceries,2024-01,Jan,1
+2024-01-25,Verizon,94.17,Utilities,2024-01,Jan,1
+2024-01-26,Starbucks,35.35,Food & Dining,2024-01,Jan,1
+2024-01-28,Dominos,39.66,Food & Dining,2024-01,Jan,1
+2024-01-28,Shell Gas,44.01,Transport,2024-01,Jan,1
+2024-01-28,Shell Gas,17.64,Transport,2024-01,Jan,1
+2024-01-29,Target Grocery,47.64,Groceries,2024-01,Jan,1
+2024-01-29,Trader Joes,38.57,Groceries,2024-01,Jan,1
+2024-01-29,Local Restaurant,8.48,Food & Dining,2024-01,Jan,1
+2024-01-29,Chevron,47.54,Transport,2024-01,Jan,1
+2024-01-31,Chick-fil-A,15.61,Food & Dining,2024-01,Jan,1
+2024-02-01,Adobe,19.91,Subscriptions,2024-02,Feb,2
+2024-02-01,McDonalds,7.42,Food & Dining,2024-02,Feb,2
+2024-02-01,Shell Gas,26.68,Transport,2024-02,Feb,2
+2024-02-01,DoorDash,24.07,Food & Dining,2024-02,Feb,2
+2024-02-01,Shell Gas,41.71,Transport,2024-02,Feb,2
+2024-02-02,Walmart Grocery,79.58,Groceries,2024-02,Feb,2
+2024-02-03,Kroger,89.89,Groceries,2024-02,Feb,2
+2024-02-03,Water Bill,108.5,Utilities,2024-02,Feb,2
+2024-02-04,Uber,24.09,Transport,2024-02,Feb,2
+2024-02-04,Target Grocery,134.51,Groceries,2024-02,Feb,2
+2024-02-06,Subway,13.71,Food & Dining,2024-02,Feb,2
+2024-02-06,Chick-fil-A,41.1,Food & Dining,2024-02,Feb,2
+2024-02-07,YouTube Premium,9.23,Entertainment,2024-02,Feb,2
+2024-02-07,McDonalds,22.73,Food & Dining,2024-02,Feb,2
+2024-02-07,Verizon,103.49,Utilities,2024-02,Feb,2
+2024-02-07,Spotify,19.71,Entertainment,2024-02,Feb,2
+2024-02-08,Microsoft 365,19.51,Subscriptions,2024-02,Feb,2
+2024-02-08,Walmart,152.13,Shopping,2024-02,Feb,2
+2024-02-08,Shell Gas,54.49,Transport,2024-02,Feb,2
+2024-02-09,Apartment Rent,800.0,Rent,2024-02,Feb,2
+2024-02-09,ExxonMobil,15.18,Transport,2024-02,Feb,2
+2024-02-10,BP Gas,44.37,Transport,2024-02,Feb,2
+2024-02-10,Gym Membership,66.16,Health,2024-02,Feb,2
+2024-02-11,Uber,17.89,Transport,2024-02,Feb,2
+2024-02-12,Amazon Books,21.14,Education,2024-02,Feb,2
+2024-02-13,Amazon,35.7,Shopping,2024-02,Feb,2
+2024-02-14,Chipotle,21.88,Food & Dining,2024-02,Feb,2
+2024-02-14,Subway,21.92,Food & Dining,2024-02,Feb,2
+2024-02-16,Lyft,22.56,Transport,2024-02,Feb,2
+2024-02-16,Chipotle,7.28,Food & Dining,2024-02,Feb,2
+2024-02-17,McDonalds,7.02,Food & Dining,2024-02,Feb,2
+2024-02-18,Walmart,257.95,Shopping,2024-02,Feb,2
+2024-02-18,Dominos,60.94,Food & Dining,2024-02,Feb,2
+2024-02-20,Chevron,10.39,Transport,2024-02,Feb,2
+2024-02-21,Target Grocery,141.51,Groceries,2024-02,Feb,2
+2024-02-21,Whole Foods,79.44,Groceries,2024-02,Feb,2
+2024-02-21,ChatGPT Plus,49.85,Subscriptions,2024-02,Feb,2
+2024-02-22,Target Grocery,51.03,Groceries,2024-02,Feb,2
+2024-02-22,Walmart,115.93,Shopping,2024-02,Feb,2
+2024-02-22,Uber,40.58,Transport,2024-02,Feb,2
+2024-02-23,Local Restaurant,7.44,Food & Dining,2024-02,Feb,2
+2024-02-24,Amazon Books,24.05,Education,2024-02,Feb,2
+2024-02-25,iCloud,15.91,Subscriptions,2024-02,Feb,2
+2024-02-25,Local Restaurant,31.47,Food & Dining,2024-02,Feb,2
+2024-02-25,Amazon,181.3,Shopping,2024-02,Feb,2
+2024-02-25,Verizon,54.01,Utilities,2024-02,Feb,2
+2024-02-25,McDonalds,14.95,Food & Dining,2024-02,Feb,2
+2024-02-26,Starbucks,43.76,Food & Dining,2024-02,Feb,2
+2024-02-27,Dominos,21.15,Food & Dining,2024-02,Feb,2
+2024-02-27,Chipotle,7.74,Food & Dining,2024-02,Feb,2
+2024-02-27,Dominos,11.65,Food & Dining,2024-02,Feb,2
+2024-02-28,Gym Membership,11.74,Health,2024-02,Feb,2
+2024-02-28,AMC Theaters,19.69,Entertainment,2024-02,Feb,2
+2024-03-01,Apartment Rent,800.0,Rent,2024-03,Mar,3
+2024-03-01,Kroger,121.19,Groceries,2024-03,Mar,3
+2024-03-02,Chick-fil-A,5.07,Food & Dining,2024-03,Mar,3
+2024-03-03,ChatGPT Plus,22.27,Subscriptions,2024-03,Mar,3
+2024-03-04,Subway,25.28,Food & Dining,2024-03,Mar,3
+2024-03-04,Udemy,28.6,Education,2024-03,Mar,3
+2024-03-04,Chick-fil-A,40.98,Food & Dining,2024-03,Mar,3
+2024-03-05,BP Gas,21.56,Transport,2024-03,Mar,3
+2024-03-05,Amazon,182.78,Shopping,2024-03,Mar,3
+2024-03-07,Chipotle,5.98,Food & Dining,2024-03,Mar,3
+2024-03-07,Chick-fil-A,31.6,Food & Dining,2024-03,Mar,3
+2024-03-08,AT&T,100.31,Utilities,2024-03,Mar,3
+2024-03-09,Lyft,13.87,Transport,2024-03,Mar,3
+2024-03-09,Uber,25.99,Transport,2024-03,Mar,3
+2024-03-09,Parking Fee,22.36,Transport,2024-03,Mar,3
+2024-03-10,Adobe,19.47,Subscriptions,2024-03,Mar,3
+2024-03-11,Spotify,13.46,Entertainment,2024-03,Mar,3
+2024-03-11,Chick-fil-A,32.89,Food & Dining,2024-03,Mar,3
+2024-03-12,Udemy,34.24,Education,2024-03,Mar,3
+2024-03-13,Lyft,10.29,Transport,2024-03,Mar,3
+2024-03-14,H&M,105.32,Shopping,2024-03,Mar,3
+2024-03-14,Lyft,55.24,Transport,2024-03,Mar,3
+2024-03-14,GoodRx,68.44,Health,2024-03,Mar,3
+2024-03-14,DoorDash,12.78,Food & Dining,2024-03,Mar,3
+2024-03-15,Olive Garden,32.03,Food & Dining,2024-03,Mar,3
+2024-03-16,Chick-fil-A,14.76,Food & Dining,2024-03,Mar,3
+2024-03-16,DoorDash,38.99,Food & Dining,2024-03,Mar,3
+2024-03-16,Amazon,86.94,Shopping,2024-03,Mar,3
+2024-03-18,Starbucks,17.15,Food & Dining,2024-03,Mar,3
+2024-03-18,Dominos,19.57,Food & Dining,2024-03,Mar,3
+2024-03-18,Lyft,30.79,Transport,2024-03,Mar,3
+2024-03-19,Dropbox,14.92,Subscriptions,2024-03,Mar,3
+2024-03-20,Costco,127.97,Groceries,2024-03,Mar,3
+2024-03-22,Netflix,9.01,Entertainment,2024-03,Mar,3
+2024-03-22,DoorDash,18.41,Food & Dining,2024-03,Mar,3
+2024-03-22,Panera Bread,29.93,Food & Dining,2024-03,Mar,3
+2024-03-22,Target Grocery,143.51,Groceries,2024-03,Mar,3
+2024-03-23,Adobe,24.44,Subscriptions,2024-03,Mar,3
+2024-03-23,Shell Gas,52.84,Transport,2024-03,Mar,3
+2024-03-23,BP Gas,13.21,Transport,2024-03,Mar,3
+2024-03-24,Internet Bill,34.69,Utilities,2024-03,Mar,3
+2024-03-24,Chipotle,29.62,Food & Dining,2024-03,Mar,3
+2024-03-25,Best Buy,172.89,Shopping,2024-03,Mar,3
+2024-03-25,Parking Fee,36.06,Transport,2024-03,Mar,3
+2024-03-25,AT&T,115.47,Utilities,2024-03,Mar,3
+2024-03-25,Dominos,31.91,Food & Dining,2024-03,Mar,3
+2024-03-26,Chipotle,31.35,Food & Dining,2024-03,Mar,3
+2024-03-26,Trader Joes,26.53,Groceries,2024-03,Mar,3
+2024-03-26,DoorDash,29.27,Food & Dining,2024-03,Mar,3
+2024-03-26,Best Buy,148.97,Shopping,2024-03,Mar,3
+2024-03-28,AMC Theaters,10.18,Entertainment,2024-03,Mar,3
+2024-03-28,Kroger,79.34,Groceries,2024-03,Mar,3
+2024-03-29,Publix,116.68,Groceries,2024-03,Mar,3
+2024-03-29,Gym Membership,29.48,Health,2024-03,Mar,3
+2024-03-31,Coursera,19.16,Education,2024-03,Mar,3
+2024-03-31,Chick-fil-A,37.89,Food & Dining,2024-03,Mar,3
+2024-03-31,Local Restaurant,42.92,Food & Dining,2024-03,Mar,3
+2024-04-01,BP Gas,17.46,Transport,2024-04,Apr,4
+2024-04-02,Walmart,59.38,Shopping,2024-04,Apr,4
+2024-04-02,AT&T,44.93,Utilities,2024-04,Apr,4
+2024-04-03,DoorDash,36.31,Food & Dining,2024-04,Apr,4
+2024-04-03,Publix,44.9,Groceries,2024-04,Apr,4
+2024-04-03,Subway,39.01,Food & Dining,2024-04,Apr,4
+2024-04-05,Amazon,90.58,Shopping,2024-04,Apr,4
+2024-04-05,Dropbox,17.97,Subscriptions,2024-04,Apr,4
+2024-04-07,Hulu,17.45,Entertainment,2024-04,Apr,4
+2024-04-07,Parking Fee,36.13,Transport,2024-04,Apr,4
+2024-04-08,Parking Fee,33.89,Transport,2024-04,Apr,4
+2024-04-08,DoorDash,33.05,Food & Dining,2024-04,Apr,4
+2024-04-08,Aldi,35.69,Groceries,2024-04,Apr,4
+2024-04-08,Microsoft 365,29.92,Subscriptions,2024-04,Apr,4
+2024-04-08,Whole Foods,147.47,Groceries,2024-04,Apr,4
+2024-04-09,ExxonMobil,57.2,Transport,2024-04,Apr,4
+2024-04-09,YouTube Premium,18.32,Entertainment,2024-04,Apr,4
+2024-04-09,Shell Gas,59.7,Transport,2024-04,Apr,4
+2024-04-09,Amazon,127.78,Shopping,2024-04,Apr,4
+2024-04-09,Aldi,66.91,Groceries,2024-04,Apr,4
+2024-04-10,Starbucks,24.77,Food & Dining,2024-04,Apr,4
+2024-04-10,Target Grocery,111.37,Groceries,2024-04,Apr,4
+2024-04-11,Olive Garden,33.29,Food & Dining,2024-04,Apr,4
+2024-04-12,Lyft,13.7,Transport,2024-04,Apr,4
+2024-04-13,Panera Bread,7.76,Food & Dining,2024-04,Apr,4
+2024-04-14,Electric Bill,92.98,Utilities,2024-04,Apr,4
+2024-04-14,Zara,174.13,Shopping,2024-04,Apr,4
+2024-04-15,Hulu,8.39,Entertainment,2024-04,Apr,4
+2024-04-15,Target Grocery,75.32,Groceries,2024-04,Apr,4
+2024-04-15,Lyft,27.04,Transport,2024-04,Apr,4
+2024-04-15,Dominos,19.19,Food & Dining,2024-04,Apr,4
+2024-04-16,Apartment Rent,800.0,Rent,2024-04,Apr,4
+2024-04-20,Walgreens,73.59,Health,2024-04,Apr,4
+2024-04-21,Walgreens,39.76,Health,2024-04,Apr,4
+2024-04-22,Chevron,34.44,Transport,2024-04,Apr,4
+2024-04-22,Dominos,17.25,Food & Dining,2024-04,Apr,4
+2024-04-22,Olive Garden,30.84,Food & Dining,2024-04,Apr,4
+2024-04-23,Local Restaurant,43.62,Food & Dining,2024-04,Apr,4
+2024-04-23,Internet Bill,112.91,Utilities,2024-04,Apr,4
+2024-04-23,Chick-fil-A,24.54,Food & Dining,2024-04,Apr,4
+2024-04-24,Olive Garden,27.79,Food & Dining,2024-04,Apr,4
+2024-04-24,Lyft,38.86,Transport,2024-04,Apr,4
+2024-04-24,H&M,130.72,Shopping,2024-04,Apr,4
+2024-04-24,Lyft,40.32,Transport,2024-04,Apr,4
+2024-04-25,Starbucks,8.72,Food & Dining,2024-04,Apr,4
+2024-04-25,Local Restaurant,35.99,Food & Dining,2024-04,Apr,4
+2024-04-26,iCloud,19.41,Subscriptions,2024-04,Apr,4
+2024-04-26,McDonalds,16.16,Food & Dining,2024-04,Apr,4
+2024-04-26,DoorDash,15.74,Food & Dining,2024-04,Apr,4
+2024-04-27,ChatGPT Plus,69.46,Subscriptions,2024-04,Apr,4
+2024-04-28,Campus Bookstore,39.38,Education,2024-04,Apr,4
+2024-04-30,Amazon,75.01,Shopping,2024-04,Apr,4
+2024-04-30,Local Restaurant,23.48,Food & Dining,2024-04,Apr,4
+2024-04-30,DoorDash,36.97,Food & Dining,2024-04,Apr,4
+2024-05-01,BP Gas,35.11,Transport,2024-05,May,5
+2024-05-03,Etsy,45.78,Shopping,2024-05,May,5
+2024-05-05,Netflix,15.31,Entertainment,2024-05,May,5
+2024-05-05,Panera Bread,21.47,Food & Dining,2024-05,May,5
+2024-05-06,DoorDash,25.33,Food & Dining,2024-05,May,5
+2024-05-07,Gym Membership,54.65,Health,2024-05,May,5
+2024-05-07,McDonalds,23.46,Food & Dining,2024-05,May,5
+2024-05-09,Local Restaurant,5.55,Food & Dining,2024-05,May,5
+2024-05-09,Internet Bill,44.22,Utilities,2024-05,May,5
+2024-05-09,Olive Garden,40.23,Food & Dining,2024-05,May,5
+2024-05-11,Amazon Books,49.71,Education,2024-05,May,5
+2024-05-11,Hulu,13.17,Entertainment,2024-05,May,5
+2024-05-11,Internet Bill,56.92,Utilities,2024-05,May,5
+2024-05-12,Campus Bookstore,14.27,Education,2024-05,May,5
+2024-05-12,Trader Joes,141.27,Groceries,2024-05,May,5
+2024-05-13,Steam,16.18,Entertainment,2024-05,May,5
+2024-05-13,Target,155.67,Shopping,2024-05,May,5
+2024-05-13,Target Grocery,141.45,Groceries,2024-05,May,5
+2024-05-13,Panera Bread,17.84,Food & Dining,2024-05,May,5
+2024-05-14,Starbucks,13.14,Food & Dining,2024-05,May,5
+2024-05-14,McDonalds,17.58,Food & Dining,2024-05,May,5
+2024-05-15,Target Grocery,63.22,Groceries,2024-05,May,5
+2024-05-15,Dominos,23.27,Food & Dining,2024-05,May,5
+2024-05-16,Subway,21.62,Food & Dining,2024-05,May,5
+2024-05-16,Lyft,10.77,Transport,2024-05,May,5
+2024-05-16,Panera Bread,29.91,Food & Dining,2024-05,May,5
+2024-05-18,Trader Joes,132.48,Groceries,2024-05,May,5
+2024-05-20,Shell Gas,52.59,Transport,2024-05,May,5
+2024-05-20,Zara,199.52,Shopping,2024-05,May,5
+2024-05-21,Walgreens,44.84,Health,2024-05,May,5
+2024-05-21,AT&T,110.9,Utilities,2024-05,May,5
+2024-05-21,Adobe,27.77,Subscriptions,2024-05,May,5
+2024-05-21,Chick-fil-A,37.54,Food & Dining,2024-05,May,5
+2024-05-22,Apartment Rent,800.0,Rent,2024-05,May,5
+2024-05-22,Etsy,376.92,Shopping,2024-05,May,5
+2024-05-22,Parking Fee,29.06,Transport,2024-05,May,5
+2024-05-22,Aldi,94.33,Groceries,2024-05,May,5
+2024-05-24,Chick-fil-A,39.6,Food & Dining,2024-05,May,5
+2024-05-24,Lyft,12.18,Transport,2024-05,May,5
+2024-05-25,iCloud,10.48,Subscriptions,2024-05,May,5
+2024-05-25,Parking Fee,42.6,Transport,2024-05,May,5
+2024-05-25,Uber,26.93,Transport,2024-05,May,5
+2024-05-26,Dropbox,11.86,Subscriptions,2024-05,May,5
+2024-05-26,iCloud,24.39,Subscriptions,2024-05,May,5
+2024-05-26,Olive Garden,43.76,Food & Dining,2024-05,May,5
+2024-05-26,Walmart Grocery,56.77,Groceries,2024-05,May,5
+2024-05-26,Chipotle,24.94,Food & Dining,2024-05,May,5
+2024-05-27,ExxonMobil,58.5,Transport,2024-05,May,5
+2024-05-27,Shell Gas,53.71,Transport,2024-05,May,5
+2024-05-27,McDonalds,16.05,Food & Dining,2024-05,May,5
+2024-05-27,Chevron,29.0,Transport,2024-05,May,5
+2024-05-30,Shell Gas,49.34,Transport,2024-05,May,5
+2024-05-31,Zara,99.74,Shopping,2024-05,May,5
+2024-05-31,AMC Theaters,18.17,Entertainment,2024-05,May,5
+2024-06-01,ExxonMobil,20.61,Transport,2024-06,Jun,6
+2024-06-01,Olive Garden,41.38,Food & Dining,2024-06,Jun,6
+2024-06-01,Chipotle,35.17,Food & Dining,2024-06,Jun,6
+2024-06-02,Etsy,108.21,Shopping,2024-06,Jun,6
+2024-06-02,AMC Theaters,16.55,Entertainment,2024-06,Jun,6
+2024-06-02,Dominos,23.86,Food & Dining,2024-06,Jun,6
+2024-06-02,ExxonMobil,53.32,Transport,2024-06,Jun,6
+2024-06-03,BP Gas,37.01,Transport,2024-06,Jun,6
+2024-06-03,Best Buy,112.33,Shopping,2024-06,Jun,6
+2024-06-03,Parking Fee,38.23,Transport,2024-06,Jun,6
+2024-06-03,ChatGPT Plus,6.5,Subscriptions,2024-06,Jun,6
+2024-06-03,Local Restaurant,40.06,Food & Dining,2024-06,Jun,6
+2024-06-03,GoodRx,53.7,Health,2024-06,Jun,6
+2024-06-05,Shell Gas,57.45,Transport,2024-06,Jun,6
+2024-06-06,Target Grocery,32.92,Groceries,2024-06,Jun,6
+2024-06-07,Chipotle,30.13,Food & Dining,2024-06,Jun,6
+2024-06-08,Panera Bread,34.9,Food & Dining,2024-06,Jun,6
+2024-06-08,Water Bill,75.5,Utilities,2024-06,Jun,6
+2024-06-08,Olive Garden,9.64,Food & Dining,2024-06,Jun,6
+2024-06-09,Amazon Books,24.97,Education,2024-06,Jun,6
+2024-06-10,McDonalds,112.57,Food & Dining,2024-06,Jun,6
+2024-06-10,H&M,313.66,Shopping,2024-06,Jun,6
+2024-06-11,Campus Bookstore,39.18,Education,2024-06,Jun,6
+2024-06-12,Adobe,23.61,Subscriptions,2024-06,Jun,6
+2024-06-12,McDonalds,10.59,Food & Dining,2024-06,Jun,6
+2024-06-13,Apartment Rent,800.0,Rent,2024-06,Jun,6
+2024-06-13,Panera Bread,31.91,Food & Dining,2024-06,Jun,6
+2024-06-14,Etsy,158.93,Shopping,2024-06,Jun,6
+2024-06-14,Adobe,7.28,Subscriptions,2024-06,Jun,6
+2024-06-15,Subway,38.22,Food & Dining,2024-06,Jun,6
+2024-06-16,iCloud,21.75,Subscriptions,2024-06,Jun,6
+2024-06-16,ExxonMobil,27.93,Transport,2024-06,Jun,6
+2024-06-16,Publix,70.52,Groceries,2024-06,Jun,6
+2024-06-16,Panera Bread,41.61,Food & Dining,2024-06,Jun,6
+2024-06-17,Panera Bread,34.29,Food & Dining,2024-06,Jun,6
+2024-06-17,Chick-fil-A,37.9,Food & Dining,2024-06,Jun,6
+2024-06-18,Costco,142.08,Groceries,2024-06,Jun,6
+2024-06-19,Starbucks,17.36,Food & Dining,2024-06,Jun,6
+2024-06-20,Chick-fil-A,43.69,Food & Dining,2024-06,Jun,6
+2024-06-21,Target Grocery,48.25,Groceries,2024-06,Jun,6
+2024-06-21,GoodRx,36.66,Health,2024-06,Jun,6
+2024-06-22,Costco,96.35,Groceries,2024-06,Jun,6
+2024-06-23,Internet Bill,94.88,Utilities,2024-06,Jun,6
+2024-06-23,Chevron,20.36,Transport,2024-06,Jun,6
+2024-06-24,AT&T,106.75,Utilities,2024-06,Jun,6
+2024-06-25,Olive Garden,43.7,Food & Dining,2024-06,Jun,6
+2024-06-26,BP Gas,26.43,Transport,2024-06,Jun,6
+2024-06-26,Panera Bread,37.17,Food & Dining,2024-06,Jun,6
+2024-06-27,Netflix,11.87,Entertainment,2024-06,Jun,6
+2024-06-27,Costco,105.14,Groceries,2024-06,Jun,6
+2024-06-27,Chevron,10.14,Transport,2024-06,Jun,6
+2024-06-29,Uber,18.59,Transport,2024-06,Jun,6
+2024-06-29,Aldi,59.18,Groceries,2024-06,Jun,6
+2024-06-30,McDonalds,15.88,Food & Dining,2024-06,Jun,6
+2024-06-30,Lyft,10.94,Transport,2024-06,Jun,6
+2024-06-30,Aldi,71.38,Groceries,2024-06,Jun,6
+2024-06-30,Water Bill,111.81,Utilities,2024-06,Jun,6
+2024-06-30,Apartment Rent,800.0,Rent,2024-06,Jun,6
+2024-06-30,iCloud,6.65,Subscriptions,2024-06,Jun,6
+2024-07-01,Chevron,41.66,Transport,2024-07,Jul,7
+2024-07-01,Starbucks,11.22,Food & Dining,2024-07,Jul,7
+2024-07-01,Doctor Visit,51.59,Health,2024-07,Jul,7
+2024-07-01,Hulu,37.07,Entertainment,2024-07,Jul,7
+2024-07-02,Subway,27.96,Food & Dining,2024-07,Jul,7
+2024-07-03,Starbucks,8.67,Food & Dining,2024-07,Jul,7
+2024-07-03,AMC Theaters,8.82,Entertainment,2024-07,Jul,7
+2024-07-03,Whole Foods,57.63,Groceries,2024-07,Jul,7
+2024-07-04,Chipotle,27.65,Food & Dining,2024-07,Jul,7
+2024-07-05,Walmart,126.44,Shopping,2024-07,Jul,7
+2024-07-05,Parking Fee,27.47,Transport,2024-07,Jul,7
+2024-07-05,Electric Bill,84.45,Utilities,2024-07,Jul,7
+2024-07-06,Campus Bookstore,49.64,Education,2024-07,Jul,7
+2024-07-08,DoorDash,24.47,Food & Dining,2024-07,Jul,7
+2024-07-08,CVS Pharmacy,55.13,Health,2024-07,Jul,7
+2024-07-08,Hulu,15.1,Entertainment,2024-07,Jul,7
+2024-07-08,Panera Bread,36.07,Food & Dining,2024-07,Jul,7
+2024-07-08,DoorDash,17.5,Food & Dining,2024-07,Jul,7
+2024-07-09,Coursera,30.18,Education,2024-07,Jul,7
+2024-07-11,Chick-fil-A,23.15,Food & Dining,2024-07,Jul,7
+2024-07-11,Chevron,13.93,Transport,2024-07,Jul,7
+2024-07-11,Dropbox,24.36,Subscriptions,2024-07,Jul,7
+2024-07-12,Parking Fee,15.29,Transport,2024-07,Jul,7
+2024-07-13,Nike,174.89,Shopping,2024-07,Jul,7
+2024-07-13,Parking Fee,44.48,Transport,2024-07,Jul,7
+2024-07-14,Etsy,154.57,Shopping,2024-07,Jul,7
+2024-07-14,Costco,42.84,Groceries,2024-07,Jul,7
+2024-07-14,DoorDash,22.68,Food & Dining,2024-07,Jul,7
+2024-07-15,Dominos,11.19,Food & Dining,2024-07,Jul,7
+2024-07-17,Internet Bill,115.88,Utilities,2024-07,Jul,7
+2024-07-18,Local Restaurant,6.05,Food & Dining,2024-07,Jul,7
+2024-07-18,Microsoft 365,14.1,Subscriptions,2024-07,Jul,7
+2024-07-19,Target,47.77,Shopping,2024-07,Jul,7
+2024-07-20,Dropbox,12.1,Subscriptions,2024-07,Jul,7
+2024-07-21,ExxonMobil,30.88,Transport,2024-07,Jul,7
+2024-07-21,Aldi,85.03,Groceries,2024-07,Jul,7
+2024-07-22,Uber,21.08,Transport,2024-07,Jul,7
+2024-07-23,Local Restaurant,9.55,Food & Dining,2024-07,Jul,7
+2024-07-23,Subway,41.86,Food & Dining,2024-07,Jul,7
+2024-07-24,Target Grocery,29.37,Groceries,2024-07,Jul,7
+2024-07-25,Walmart,58.71,Shopping,2024-07,Jul,7
+2024-07-25,Subway,6.16,Food & Dining,2024-07,Jul,7
+2024-07-26,Local Restaurant,43.98,Food & Dining,2024-07,Jul,7
+2024-07-26,Chick-fil-A,39.72,Food & Dining,2024-07,Jul,7
+2024-07-26,Uber,38.79,Transport,2024-07,Jul,7
+2024-07-26,McDonalds,19.0,Food & Dining,2024-07,Jul,7
+2024-07-29,Lyft,12.66,Transport,2024-07,Jul,7
+2024-07-29,Uber,56.54,Transport,2024-07,Jul,7
+2024-07-31,Subway,27.36,Food & Dining,2024-07,Jul,7
+2024-07-31,Apartment Rent,800.0,Rent,2024-07,Jul,7
+2024-08-01,iCloud,15.92,Subscriptions,2024-08,Aug,8
+2024-08-01,Whole Foods,30.9,Groceries,2024-08,Aug,8
+2024-08-01,Amazon,59.11,Shopping,2024-08,Aug,8
+2024-08-02,Chevron,57.01,Transport,2024-08,Aug,8
+2024-08-03,Chipotle,38.25,Food & Dining,2024-08,Aug,8
+2024-08-03,Aldi,124.16,Groceries,2024-08,Aug,8
+2024-08-04,Panera Bread,42.91,Food & Dining,2024-08,Aug,8
+2024-08-05,Chipotle,11.2,Food & Dining,2024-08,Aug,8
+2024-08-05,CVS Pharmacy,64.01,Health,2024-08,Aug,8
+2024-08-05,Parking Fee,32.56,Transport,2024-08,Aug,8
+2024-08-05,Lyft,59.73,Transport,2024-08,Aug,8
+2024-08-06,Walmart Grocery,103.35,Groceries,2024-08,Aug,8
+2024-08-06,CVS Pharmacy,35.0,Health,2024-08,Aug,8
+2024-08-06,Adobe,23.83,Subscriptions,2024-08,Aug,8
+2024-08-07,Parking Fee,33.62,Transport,2024-08,Aug,8
+2024-08-07,Costco,85.38,Groceries,2024-08,Aug,8
+2024-08-07,Campus Bookstore,49.56,Education,2024-08,Aug,8
+2024-08-08,Verizon,33.99,Utilities,2024-08,Aug,8
+2024-08-08,Chipotle,31.8,Food & Dining,2024-08,Aug,8
+2024-08-09,Adobe,26.64,Subscriptions,2024-08,Aug,8
+2024-08-11,Shell Gas,48.81,Transport,2024-08,Aug,8
+2024-08-12,Dropbox,13.48,Subscriptions,2024-08,Aug,8
+2024-08-12,Publix,128.04,Groceries,2024-08,Aug,8
+2024-08-13,Netflix,15.63,Entertainment,2024-08,Aug,8
+2024-08-13,Amazon,131.91,Shopping,2024-08,Aug,8
+2024-08-14,Hulu,8.81,Entertainment,2024-08,Aug,8
+2024-08-14,Panera Bread,5.73,Food & Dining,2024-08,Aug,8
+2024-08-14,Steam,14.65,Entertainment,2024-08,Aug,8
+2024-08-15,Kroger,112.48,Groceries,2024-08,Aug,8
+2024-08-16,Best Buy,49.65,Shopping,2024-08,Aug,8
+2024-08-16,Chipotle,41.67,Food & Dining,2024-08,Aug,8
+2024-08-17,Etsy,26.62,Shopping,2024-08,Aug,8
+2024-08-18,Chick-fil-A,10.16,Food & Dining,2024-08,Aug,8
+2024-08-18,Uber,49.57,Transport,2024-08,Aug,8
+2024-08-19,DoorDash,44.38,Food & Dining,2024-08,Aug,8
+2024-08-19,DoorDash,39.93,Food & Dining,2024-08,Aug,8
+2024-08-20,Water Bill,86.86,Utilities,2024-08,Aug,8
+2024-08-20,Walmart,186.39,Shopping,2024-08,Aug,8
+2024-08-21,Local Restaurant,8.74,Food & Dining,2024-08,Aug,8
+2024-08-21,Dominos,43.78,Food & Dining,2024-08,Aug,8
+2024-08-21,Local Restaurant,6.51,Food & Dining,2024-08,Aug,8
+2024-08-22,ExxonMobil,33.46,Transport,2024-08,Aug,8
+2024-08-22,Olive Garden,14.36,Food & Dining,2024-08,Aug,8
+2024-08-22,DoorDash,10.24,Food & Dining,2024-08,Aug,8
+2024-08-23,Olive Garden,41.16,Food & Dining,2024-08,Aug,8
+2024-08-23,Udemy,45.43,Education,2024-08,Aug,8
+2024-08-23,Chipotle,92.36,Food & Dining,2024-08,Aug,8
+2024-08-23,McDonalds,25.31,Food & Dining,2024-08,Aug,8
+2024-08-24,Verizon,104.73,Utilities,2024-08,Aug,8
+2024-08-26,Shell Gas,10.95,Transport,2024-08,Aug,8
+2024-08-29,Netflix,8.97,Entertainment,2024-08,Aug,8
+2024-08-29,DoorDash,11.14,Food & Dining,2024-08,Aug,8
+2024-08-29,McDonalds,31.85,Food & Dining,2024-08,Aug,8
+2024-08-29,Verizon,69.56,Utilities,2024-08,Aug,8
+2024-08-30,Panera Bread,31.44,Food & Dining,2024-08,Aug,8
+2024-08-31,Amazon Books,19.67,Education,2024-08,Aug,8
+2024-08-31,Aldi,122.97,Groceries,2024-08,Aug,8
+2024-09-01,Lyft,35.14,Transport,2024-09,Sep,9
+2024-09-01,Local Restaurant,19.68,Food & Dining,2024-09,Sep,9
+2024-09-02,Nike,187.93,Shopping,2024-09,Sep,9
+2024-09-02,Trader Joes,149.64,Groceries,2024-09,Sep,9
+2024-09-03,Electric Bill,84.6,Utilities,2024-09,Sep,9
+2024-09-03,Kroger,37.64,Groceries,2024-09,Sep,9
+2024-09-04,Water Bill,56.77,Utilities,2024-09,Sep,9
+2024-09-05,McDonalds,34.08,Food & Dining,2024-09,Sep,9
+2024-09-05,Dominos,103.0,Food & Dining,2024-09,Sep,9
+2024-09-07,ExxonMobil,13.71,Transport,2024-09,Sep,9
+2024-09-08,Panera Bread,22.76,Food & Dining,2024-09,Sep,9
+2024-09-09,Udemy,40.43,Education,2024-09,Sep,9
+2024-09-09,ChatGPT Plus,15.45,Subscriptions,2024-09,Sep,9
+2024-09-10,Parking Fee,38.75,Transport,2024-09,Sep,9
+2024-09-11,Microsoft 365,8.52,Subscriptions,2024-09,Sep,9
+2024-09-11,Parking Fee,59.15,Transport,2024-09,Sep,9
+2024-09-11,Starbucks,34.07,Food & Dining,2024-09,Sep,9
+2024-09-12,Shell Gas,28.04,Transport,2024-09,Sep,9
+2024-09-13,Chick-fil-A,41.54,Food & Dining,2024-09,Sep,9
+2024-09-13,Zara,171.5,Shopping,2024-09,Sep,9
+2024-09-13,Chipotle,43.11,Food & Dining,2024-09,Sep,9
+2024-09-13,Uber,16.42,Transport,2024-09,Sep,9
+2024-09-14,Target,107.98,Shopping,2024-09,Sep,9
+2024-09-14,ExxonMobil,39.39,Transport,2024-09,Sep,9
+2024-09-14,GoodRx,54.93,Health,2024-09,Sep,9
+2024-09-14,Whole Foods,135.87,Groceries,2024-09,Sep,9
+2024-09-15,Walmart,46.67,Shopping,2024-09,Sep,9
+2024-09-15,Gym Membership,201.25,Health,2024-09,Sep,9
+2024-09-16,Chipotle,26.82,Food & Dining,2024-09,Sep,9
+2024-09-16,Chick-fil-A,11.67,Food & Dining,2024-09,Sep,9
+2024-09-16,Chick-fil-A,15.98,Food & Dining,2024-09,Sep,9
+2024-09-16,Olive Garden,6.39,Food & Dining,2024-09,Sep,9
+2024-09-16,Subway,32.76,Food & Dining,2024-09,Sep,9
+2024-09-17,Zara,38.16,Shopping,2024-09,Sep,9
+2024-09-19,Apartment Rent,800.0,Rent,2024-09,Sep,9
+2024-09-19,ExxonMobil,33.93,Transport,2024-09,Sep,9
+2024-09-19,Publix,123.18,Groceries,2024-09,Sep,9
+2024-09-19,Olive Garden,19.69,Food & Dining,2024-09,Sep,9
+2024-09-20,iCloud,9.75,Subscriptions,2024-09,Sep,9
+2024-09-21,Subway,33.16,Food & Dining,2024-09,Sep,9
+2024-09-21,Panera Bread,19.49,Food & Dining,2024-09,Sep,9
+2024-09-21,Steam,11.18,Entertainment,2024-09,Sep,9
+2024-09-23,Shell Gas,35.91,Transport,2024-09,Sep,9
+2024-09-24,Target Grocery,106.82,Groceries,2024-09,Sep,9
+2024-09-25,Microsoft 365,25.34,Subscriptions,2024-09,Sep,9
+2024-09-25,Shell Gas,13.29,Transport,2024-09,Sep,9
+2024-09-25,Steam,12.05,Entertainment,2024-09,Sep,9
+2024-09-27,McDonalds,42.81,Food & Dining,2024-09,Sep,9
+2024-09-28,Kroger,44.8,Groceries,2024-09,Sep,9
+2024-09-30,Gym Membership,33.12,Health,2024-09,Sep,9
+2024-09-30,iCloud,12.11,Subscriptions,2024-09,Sep,9
+2024-10-01,Subway,34.1,Food & Dining,2024-10,Oct,10
+2024-10-02,Water Bill,88.76,Utilities,2024-10,Oct,10
+2024-10-02,Costco,39.21,Groceries,2024-10,Oct,10
+2024-10-03,Panera Bread,27.13,Food & Dining,2024-10,Oct,10
+2024-10-04,Dominos,72.6,Food & Dining,2024-10,Oct,10
+2024-10-04,Uber,37.9,Transport,2024-10,Oct,10
+2024-10-05,Steam,16.35,Entertainment,2024-10,Oct,10
+2024-10-05,Etsy,54.59,Shopping,2024-10,Oct,10
+2024-10-06,Electric Bill,55.69,Utilities,2024-10,Oct,10
+2024-10-06,Parking Fee,24.45,Transport,2024-10,Oct,10
+2024-10-07,Olive Garden,25.77,Food & Dining,2024-10,Oct,10
+2024-10-07,Chipotle,20.72,Food & Dining,2024-10,Oct,10
+2024-10-08,Walmart,68.73,Shopping,2024-10,Oct,10
+2024-10-08,Starbucks,21.02,Food & Dining,2024-10,Oct,10
+2024-10-08,Chipotle,12.96,Food & Dining,2024-10,Oct,10
+2024-10-09,Panera Bread,36.8,Food & Dining,2024-10,Oct,10
+2024-10-10,Whole Foods,123.58,Groceries,2024-10,Oct,10
+2024-10-10,Publix,73.68,Groceries,2024-10,Oct,10
+2024-10-11,Chevron,27.12,Transport,2024-10,Oct,10
+2024-10-12,Water Bill,88.55,Utilities,2024-10,Oct,10
+2024-10-12,Starbucks,19.73,Food & Dining,2024-10,Oct,10
+2024-10-12,Chevron,28.84,Transport,2024-10,Oct,10
+2024-10-13,Olive Garden,24.95,Food & Dining,2024-10,Oct,10
+2024-10-13,Starbucks,6.81,Food & Dining,2024-10,Oct,10
+2024-10-13,Parking Fee,40.57,Transport,2024-10,Oct,10
+2024-10-13,Olive Garden,35.58,Food & Dining,2024-10,Oct,10
+2024-10-13,Local Restaurant,24.59,Food & Dining,2024-10,Oct,10
+2024-10-13,BP Gas,38.04,Transport,2024-10,Oct,10
+2024-10-14,Best Buy,180.72,Shopping,2024-10,Oct,10
+2024-10-14,ChatGPT Plus,17.35,Subscriptions,2024-10,Oct,10
+2024-10-16,Olive Garden,36.39,Food & Dining,2024-10,Oct,10
+2024-10-16,YouTube Premium,15.04,Entertainment,2024-10,Oct,10
+2024-10-16,DoorDash,9.75,Food & Dining,2024-10,Oct,10
+2024-10-17,Aldi,113.78,Groceries,2024-10,Oct,10
+2024-10-18,Walgreens,10.36,Health,2024-10,Oct,10
+2024-10-18,Steam,10.71,Entertainment,2024-10,Oct,10
+2024-10-19,Uber,40.5,Transport,2024-10,Oct,10
+2024-10-19,Lyft,25.85,Transport,2024-10,Oct,10
+2024-10-19,Target,79.08,Shopping,2024-10,Oct,10
+2024-10-19,Walmart Grocery,97.6,Groceries,2024-10,Oct,10
+2024-10-20,Coursera,46.53,Education,2024-10,Oct,10
+2024-10-21,Parking Fee,46.05,Transport,2024-10,Oct,10
+2024-10-21,Apartment Rent,800.0,Rent,2024-10,Oct,10
+2024-10-22,Zara,68.24,Shopping,2024-10,Oct,10
+2024-10-22,Dropbox,9.66,Subscriptions,2024-10,Oct,10
+2024-10-23,Subway,28.75,Food & Dining,2024-10,Oct,10
+2024-10-24,ExxonMobil,46.37,Transport,2024-10,Oct,10
+2024-10-24,iCloud,84.42,Subscriptions,2024-10,Oct,10
+2024-10-25,Local Restaurant,10.59,Food & Dining,2024-10,Oct,10
+2024-10-25,Udemy,173.93,Education,2024-10,Oct,10
+2024-10-27,ExxonMobil,20.9,Transport,2024-10,Oct,10
+2024-10-28,Apartment Rent,800.0,Rent,2024-10,Oct,10
+2024-10-28,Shell Gas,59.31,Transport,2024-10,Oct,10
+2024-10-29,Chick-fil-A,31.77,Food & Dining,2024-10,Oct,10
+2024-10-30,Panera Bread,11.5,Food & Dining,2024-10,Oct,10
+2024-10-30,BP Gas,59.64,Transport,2024-10,Oct,10
+2024-10-30,Olive Garden,17.27,Food & Dining,2024-10,Oct,10
+2024-10-31,H&M,169.44,Shopping,2024-10,Oct,10
+2024-10-31,Doctor Visit,79.54,Health,2024-10,Oct,10
+2024-10-31,Olive Garden,17.94,Food & Dining,2024-10,Oct,10
+2024-10-31,Olive Garden,11.13,Food & Dining,2024-10,Oct,10
+2024-11-04,Chick-fil-A,14.42,Food & Dining,2024-11,Nov,11
+2024-11-04,Chipotle,5.56,Food & Dining,2024-11,Nov,11
+2024-11-04,Panera Bread,32.71,Food & Dining,2024-11,Nov,11
+2024-11-05,Panera Bread,29.59,Food & Dining,2024-11,Nov,11
+2024-11-05,ExxonMobil,11.09,Transport,2024-11,Nov,11
+2024-11-05,DoorDash,31.98,Food & Dining,2024-11,Nov,11
+2024-11-05,Lyft,19.0,Transport,2024-11,Nov,11
+2024-11-05,Microsoft 365,25.14,Subscriptions,2024-11,Nov,11
+2024-11-05,Etsy,139.6,Shopping,2024-11,Nov,11
+2024-11-06,Subway,28.3,Food & Dining,2024-11,Nov,11
+2024-11-06,Trader Joes,35.11,Groceries,2024-11,Nov,11
+2024-11-07,Kroger,139.24,Groceries,2024-11,Nov,11
+2024-11-07,Walmart,66.0,Shopping,2024-11,Nov,11
+2024-11-08,Lyft,14.01,Transport,2024-11,Nov,11
+2024-11-09,Dropbox,8.73,Subscriptions,2024-11,Nov,11
+2024-11-09,Uber,45.02,Transport,2024-11,Nov,11
+2024-11-10,Walmart Grocery,92.64,Groceries,2024-11,Nov,11
+2024-11-11,Coursera,48.89,Education,2024-11,Nov,11
+2024-11-11,Local Restaurant,37.08,Food & Dining,2024-11,Nov,11
+2024-11-12,Subway,32.61,Food & Dining,2024-11,Nov,11
+2024-11-13,Dropbox,29.19,Subscriptions,2024-11,Nov,11
+2024-11-13,Best Buy,167.32,Shopping,2024-11,Nov,11
+2024-11-13,Walgreens,62.81,Health,2024-11,Nov,11
+2024-11-14,Trader Joes,31.82,Groceries,2024-11,Nov,11
+2024-11-15,Chick-fil-A,38.08,Food & Dining,2024-11,Nov,11
+2024-11-15,Netflix,10.89,Entertainment,2024-11,Nov,11
+2024-11-15,Netflix,13.36,Entertainment,2024-11,Nov,11
+2024-11-15,Panera Bread,21.63,Food & Dining,2024-11,Nov,11
+2024-11-16,ExxonMobil,42.29,Transport,2024-11,Nov,11
+2024-11-17,Campus Bookstore,41.43,Education,2024-11,Nov,11
+2024-11-17,Internet Bill,49.89,Utilities,2024-11,Nov,11
+2024-11-17,Electric Bill,51.32,Utilities,2024-11,Nov,11
+2024-11-19,Target,20.96,Shopping,2024-11,Nov,11
+2024-11-19,Internet Bill,58.7,Utilities,2024-11,Nov,11
+2024-11-20,ChatGPT Plus,16.84,Subscriptions,2024-11,Nov,11
+2024-11-20,Dominos,32.21,Food & Dining,2024-11,Nov,11
+2024-11-21,McDonalds,26.02,Food & Dining,2024-11,Nov,11
+2024-11-21,Walmart Grocery,78.95,Groceries,2024-11,Nov,11
+2024-11-22,Aldi,94.45,Groceries,2024-11,Nov,11
+2024-11-23,Chevron,16.65,Transport,2024-11,Nov,11
+2024-11-23,Local Restaurant,23.72,Food & Dining,2024-11,Nov,11
+2024-11-23,Netflix,31.48,Entertainment,2024-11,Nov,11
+2024-11-24,Lyft,32.43,Transport,2024-11,Nov,11
+2024-11-27,Coursera,27.48,Education,2024-11,Nov,11
+2024-11-27,Walgreens,75.01,Health,2024-11,Nov,11
+2024-11-28,Local Restaurant,33.98,Food & Dining,2024-11,Nov,11
+2024-11-28,Walmart Grocery,119.36,Groceries,2024-11,Nov,11
+2024-11-29,Shell Gas,36.22,Transport,2024-11,Nov,11
+2024-11-30,Chick-fil-A,14.71,Food & Dining,2024-11,Nov,11
+2024-11-30,Apartment Rent,800.0,Rent,2024-11,Nov,11
+2024-12-01,Walmart Grocery,88.11,Groceries,2024-12,Dec,12
+2024-12-01,ChatGPT Plus,21.52,Subscriptions,2024-12,Dec,12
+2024-12-02,Panera Bread,14.2,Food & Dining,2024-12,Dec,12
+2024-12-02,Panera Bread,65.32,Food & Dining,2024-12,Dec,12
+2024-12-02,Doctor Visit,20.09,Health,2024-12,Dec,12
+2024-12-02,Chevron,32.8,Transport,2024-12,Dec,12
+2024-12-03,Spotify,18.82,Entertainment,2024-12,Dec,12
+2024-12-03,DoorDash,33.15,Food & Dining,2024-12,Dec,12
+2024-12-03,iCloud,18.83,Subscriptions,2024-12,Dec,12
+2024-12-03,Olive Garden,27.03,Food & Dining,2024-12,Dec,12
+2024-12-03,Local Restaurant,17.86,Food & Dining,2024-12,Dec,12
+2024-12-04,Chick-fil-A,31.95,Food & Dining,2024-12,Dec,12
+2024-12-05,Target,135.94,Shopping,2024-12,Dec,12
+2024-12-06,Campus Bookstore,48.76,Education,2024-12,Dec,12
+2024-12-06,Whole Foods,119.24,Groceries,2024-12,Dec,12
+2024-12-06,Subway,167.68,Food & Dining,2024-12,Dec,12
+2024-12-07,Local Restaurant,40.31,Food & Dining,2024-12,Dec,12
+2024-12-07,Publix,38.19,Groceries,2024-12,Dec,12
+2024-12-09,Shell Gas,10.84,Transport,2024-12,Dec,12
+2024-12-10,Local Restaurant,30.95,Food & Dining,2024-12,Dec,12
+2024-12-10,Chevron,22.16,Transport,2024-12,Dec,12
+2024-12-11,Best Buy,134.31,Shopping,2024-12,Dec,12
+2024-12-13,Uber,10.86,Transport,2024-12,Dec,12
+2024-12-13,Etsy,59.46,Shopping,2024-12,Dec,12
+2024-12-14,DoorDash,33.8,Food & Dining,2024-12,Dec,12
+2024-12-14,Verizon,81.0,Utilities,2024-12,Dec,12
+2024-12-14,AMC Theaters,11.25,Entertainment,2024-12,Dec,12
+2024-12-15,iCloud,24.95,Subscriptions,2024-12,Dec,12
+2024-12-15,Chevron,22.62,Transport,2024-12,Dec,12
+2024-12-16,McDonalds,41.89,Food & Dining,2024-12,Dec,12
+2024-12-16,ExxonMobil,56.7,Transport,2024-12,Dec,12
+2024-12-16,iCloud,24.59,Subscriptions,2024-12,Dec,12
+2024-12-17,Lyft,50.31,Transport,2024-12,Dec,12
+2024-12-17,Lyft,10.79,Transport,2024-12,Dec,12
+2024-12-17,Hulu,18.79,Entertainment,2024-12,Dec,12
+2024-12-17,Internet Bill,59.86,Utilities,2024-12,Dec,12
+2024-12-19,Chipotle,5.65,Food & Dining,2024-12,Dec,12
+2024-12-19,Trader Joes,79.91,Groceries,2024-12,Dec,12
+2024-12-19,Local Restaurant,13.68,Food & Dining,2024-12,Dec,12
+2024-12-19,McDonalds,34.88,Food & Dining,2024-12,Dec,12
+2024-12-20,Amazon,32.3,Shopping,2024-12,Dec,12
+2024-12-21,Lyft,13.95,Transport,2024-12,Dec,12
+2024-12-21,Olive Garden,35.47,Food & Dining,2024-12,Dec,12
+2024-12-22,Aldi,28.84,Groceries,2024-12,Dec,12
+2024-12-22,Water Bill,113.6,Utilities,2024-12,Dec,12
+2024-12-23,McDonalds,12.53,Food & Dining,2024-12,Dec,12
+2024-12-23,Target,180.54,Shopping,2024-12,Dec,12
